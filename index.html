@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Shortener</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1>URL Shortener</h1>
+
+            <!-- URL Shortener Form -->
+            <form id="urlForm">
+                <input type="text" id="longURL" placeholder="Enter long URL" required>
+                <input type="number" id="validity" placeholder="Validity in minutes" value="30">
+                <input type="text" id="customShortcode" placeholder="Custom Shortcode (optional)">
+                <button type="submit">Shorten URL</button>
+            </form>
+
+            <!-- Error Message -->
+            <div id="errorMessage" class="error"></div>
+
+            <!-- Shortened URL Display -->
+            <div id="shortenedURLContainer">
+                <p><strong>Shortened URL:</strong> <span id="shortenedURL"></span></p>
+            </div>
+        </div>
+
+        <!-- Shortened URL Statistics Table -->
+        <div class="statistics">
+            <h2>Shortened URLs Statistics</h2>
+            <table id="statisticsTable">
+                <thead>
+                    <tr>
+                        <th>Original URL</th>
+                        <th>Shortened URL</th>
+                        <th>Expiry</th>
+                        <th>Clicks</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Dynamic URL data will be inserted here -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
